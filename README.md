@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=210&section=header&text=Ahmed%20Medhat&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Cybersecurity%20%26%20Networking&descAlignY=60&descSize=18" width="100%" alt="Ahmed Medhat, Full Stack Developer, Cybersecurity and Networking" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+reliable+web+applications;Securing+what+I+build;Linux+%7C+Docker+%7C+Networking;Music+producer+after+hours" alt="Typing introduction" />
-
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-medhat-ramadan-4061b7263)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ahmedmedhat)
 ![Followers](https://img.shields.io/github/followers/ahmedmedhat-se?style=for-the-badge&logo=github&color=1F6FEB)
