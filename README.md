@@ -1,26 +1,40 @@
 <div align="center">
 
-# Ahmed Medhat
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=210&section=header&text=Ahmed%20Medhat&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Cybersecurity%20%26%20Networking&descAlignY=60&descSize=18" width="100%" alt="Ahmed Medhat, Full Stack Developer, Cybersecurity and Networking" />
 
-### Full Stack Web Developer | Software & Networking Engineering Technology
-
-**I build web applications with a focus on reliability, maintainability and security.**
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+reliable+web+applications;Securing+what+I+build;Linux+%7C+Docker+%7C+Networking;Music+producer+after+hours" alt="Typing introduction" />
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-medhat-ramadan-4061b7263)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ahmedmedhat)
+![Followers](https://img.shields.io/github/followers/ahmedmedhat-se?style=for-the-badge&logo=github&color=1F6FEB)
+![Profile views](https://komarev.com/ghpvc/?username=ahmedmedhat-se&style=for-the-badge&color=1F6FEB)
 
 </div>
 
 ---
 ## Recruiter Snapshot
-| | |
-|---|---|
-| **Role** | Full Stack Web Developer |
-| **Major** | Network & Cybersecurity Engineering Technology |
-| **Core stack** | JavaScript, TypeScript, React, Node.js, PHP, Laravel |
-| **Infrastructure** | Linux, Docker, Git |
-| **Location** | Egypt |
-| **Availability** | Open to remote and on-site roles, and freelance projects |
+
+```console
+ahmed@github:~$ whoami
+Ahmed Medhat - Full Stack Web Developer
+
+ahmed@github:~$ cat profile.yml
+major:        Cybersecurity & Networking
+frontend:     [React, TypeScript, JavaScript, Bootstrap]
+backend:      [Node.js, Express, PHP, Laravel]
+data:         [MySQL, PostgreSQL, MongoDB, Redis]
+infra:        [Linux, Docker, Git]
+location:     Egypt
+work_mode:    [Remote, On-site, Freelance]
+side_quest:   Music Production
+
+ahmed@github:~$ ./hire.sh
+[OK] Open to engineering roles. Connection ready.
+```
+
+| 🌐 Build | 🔐 Secure | 🐳 Ship |
+|:---:|:---:|:---:|
+| Frontend to database | Security and networking major | Linux and Docker |
 
 ---
 ## About Me
@@ -31,9 +45,7 @@ I'm a developer who connects **frontend experience**, **backend reliability** an
 - **Problem solver:** I practice algorithmic thinking on Codeforces.
 
 ---
-
 ## Technical Skills
-
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -63,9 +75,17 @@ I'm a developer who connects **frontend experience**, **backend reliability** an
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
-## GitHub Activity
+## GitHub Analytics
 
 <div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmedmedhat-se&theme=github_dark" width="98%" alt="Profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmedmedhat-se&theme=github_dark" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ahmedmedhat-se&theme=github_dark" width="49%" alt="Most productive time" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmedmedhat-se&theme=github_dark" width="49%" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmedmedhat-se&theme=github_dark" width="49%" alt="Commits per language" />
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=ahmedmedhat-se&theme=react&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF7B72&currStreakLabel=58A6FF)
 
